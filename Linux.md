@@ -4,3 +4,4 @@
 ## Network sharing
 ### nfs
 * Server: /etc/exports + `sudo exportfs -rav`
+* Client: mount -vvvv <server address>:<path on server> <path on client>
