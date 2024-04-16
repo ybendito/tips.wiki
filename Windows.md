@@ -1,1 +1,1 @@
-# [WinDbg](https://github.com/ybendito/tips/wiki/Linux)
+# [WinDbg](https://github.com/ybendito/tips/wiki/WinDbg)
