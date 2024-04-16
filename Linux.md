@@ -2,6 +2,28 @@
 # [bash](https://github.com/ybendito/tips/wiki/bash)
 # Common
 ## Network sharing
+
+***
 ### nfs
 * Server: /etc/exports + `sudo exportfs -rav`
 * Client: `mount -vvvv <server address>:<path on server> <path on client>`
+***
+### smb
+* Server
+* 
+***
+### qemu custom parameters (2 variants)
+<domain type='kvm' xmlns:qemu='http://libvirt.org/schemas/domain/qemu/1.0'>
+<qemu:commandline>
+<arg value='-global'/>
+<arg value='e1000.mitigation=off'/>
+<env name='ID' value='wibble'/> 
+</qemu:commandline>
+
+<commandline xmlns="http://libvirt.org/schemas/domain/qemu/1.0">
+<arg value='-global'/>
+<arg value='e1000.mitigation=off'/>
+<env name='ID' value='wibble'/> 
+</commandline>
+
+***
