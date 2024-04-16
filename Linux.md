@@ -13,17 +13,17 @@
 * 
 ***
 ### qemu custom parameters (2 variants)
-<domain type='kvm' xmlns:qemu='http://libvirt.org/schemas/domain/qemu/1.0'>
-<qemu:commandline>
-<arg value='-global'/>
-<arg value='e1000.mitigation=off'/>
-<env name='ID' value='wibble'/> 
-</qemu:commandline>
-
-<commandline xmlns="http://libvirt.org/schemas/domain/qemu/1.0">
-<arg value='-global'/>
-<arg value='e1000.mitigation=off'/>
-<env name='ID' value='wibble'/> 
-</commandline>
+* `<domain type='kvm' xmlns:qemu='http://libvirt.org/schemas/domain/qemu/1.0'>`
+* `<qemu:commandline>`
+* `<arg value='-global'/>`
+* `<arg value='e1000.mitigation=off'/>`
+* `<env name='ID' value='wibble'/> `
+* `</qemu:commandline>`
+*     **Or**
+* `<commandline xmlns="http://libvirt.org/schemas/domain/qemu/1.0">`
+* `<arg value='-global'/>`
+* `<arg value='e1000.mitigation=off'/>`
+* `<env name='ID' value='wibble'/> `
+* `</commandline>`
 
 ***
