@@ -18,8 +18,8 @@
 * `<arg value='-global'/>`
 * `<arg value='e1000.mitigation=off'/>`
 * `<env name='ID' value='wibble'/> `
-* `</qemu:commandline>`
-*     OR
+* `</qemu:commandline>`<br>
+     **OR**
 * `<commandline xmlns="http://libvirt.org/schemas/domain/qemu/1.0">`
 * `<arg value='-global'/>`
 * `<arg value='e1000.mitigation=off'/>`
