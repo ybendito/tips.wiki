@@ -10,7 +10,8 @@
 ***
 ### smb
 * Server
-* 
+* Client:<br>
+mount -t cifs -o username=user //192.168.1.122/myshare /mnt/share
 ***
 ### qemu custom parameters (2 variants)
 * `<domain type='kvm' xmlns:qemu='http://libvirt.org/schemas/domain/qemu/1.0'>`
