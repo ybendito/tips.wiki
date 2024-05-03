@@ -32,5 +32,7 @@ mount -t cifs -o username=user //192.168.1.122/myshare /mnt/share
 * `virsh -c qemu:///system qemu-monitor-command --hmp <domain> '<command> [...]'`
 * `v qemu-monitor-command --hmp red 'system_powerdown'`
 
-*** port scan
+*** 
+### port scan
 * for TCP `nmap -sT -p5900-5960 virtlab1009.lab.eng.rdu2.redhat.com`
+
