@@ -7,3 +7,8 @@ Decoding evtx file:
 ***
 PDB parsing [github](https://github.com/yanqi27/DIA2Dump)
 ***
+Windows 11 old right-click menu
+> reg.exe add "HKCU\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\InprocServer32" /f /ve
+Windows 11 modern right-click menu
+> reg.exe delete "HKCU\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}" /f
+***
