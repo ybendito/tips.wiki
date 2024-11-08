@@ -1,3 +1,4 @@
+[GDB cheat sheet](https://darkdust.net/files/GDB%20Cheat%20Sheet.pdf)
 * attach: gdb -p $(pidof qemu-system-x86_64)
 * info threads
 * `thread <id>`
