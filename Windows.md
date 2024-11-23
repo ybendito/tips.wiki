@@ -20,5 +20,6 @@ Windows 11 modern right-click menu
 > HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile\NetworkThrottlingIndex
 
 0xffffffff disabled
+
 default is usually 10 (packets)
 ***
