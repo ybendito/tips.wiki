@@ -5,7 +5,7 @@
 
 ***
 ### nfs
-* Server: /etc/exports + `sudo exportfs -rav`+ ensure nfs-server.service is running
+* Server: install nfs-utils, edit /etc/exports + `sudo exportfs -rav`+ ensure nfs-server.service is running
 * Client: `mount -vvvv <server address>:<path on server> <path on client>`
 ***
 ### smb
