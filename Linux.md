@@ -9,7 +9,7 @@
 * Client: `mount -vvvv <server address>:<path on server> <path on client>`
 ***
 ### smb
-* Server
+* Server: install samba, start smb.service, `sudo smbpasswd -a <username>`
 * Client:<br>
 mount -t cifs -o username=user //192.168.1.122/myshare /mnt/share
 ***
