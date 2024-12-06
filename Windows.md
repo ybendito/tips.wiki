@@ -16,8 +16,13 @@ Windows 11 old right-click menu
 Windows 11 modern right-click menu
 > reg.exe delete "HKCU\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}" /f
 ***
+
+Unicorn remote desktop
+> HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon ForceAutoLogon <= 0
+***
+
 ## Network
-> HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile\NetworkThrottlingIndex
+> HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile\NetworkThrottlingIndex
 
 0xffffffff disabled
 
