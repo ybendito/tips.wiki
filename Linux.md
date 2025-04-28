@@ -40,3 +40,21 @@ mount -t cifs -o username=user //192.168.1.122/myshare /mnt/share
 * `echo 2 > /sys/class/net/enp1s0f0/device/sriov_numvfs`
 * `ip link set enp1s0f0 vf 0 mac 52:54:00:ac:39:e2`
 
+### Mount QCOW2 image
+    #!/bin/bash
+    echo mounting $1 on $2
+    if [ -e $2/. ]; then
+      echo directory $2 exists
+    else
+      echo creating $2
+      mkdir $2
+    fi
+    modprobe nbd max_part=8
+    qemu-nbd --connect=/dev/nbd0 $1
+    fdisk /dev/nbd0 -l
+    mount /dev/nbd0p3 $2
+    echo running nested shell, type 'exit' to unmount
+    bash
+    umount $2
+    qemu-nbd --disconnect /dev/nbd0
+    rmmod nbd
