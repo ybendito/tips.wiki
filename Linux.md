@@ -36,7 +36,7 @@ mount -t cifs -o username=user //192.168.1.122/myshare /mnt/share
 ### port scan
 * for TCP `nmap -sT -p5900-5960 virtlab1009.lab.eng.rdu2.redhat.com`
 
-## SR-IOV configuration
+### SR-IOV configuration
 * `echo 2 > /sys/class/net/enp1s0f0/device/sriov_numvfs`
 * `ip link set enp1s0f0 vf 0 mac 52:54:00:ac:39:e2`
 
