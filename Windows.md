@@ -23,6 +23,11 @@ PDB parsing [github](https://github.com/yanqi27/DIA2Dump)
 **WMIC install**
 > dism /online /add-capability /capabilityname:wmic
 
+**Verify driver package files**
+> **Example**:
+> "c:\Program Files (x86)\Windows Kits\10\bin\10.0.17763.0\x64\signtool.exe" verify /v /pa /c balloon.cat balloon.inf balloon.sys
+
+
 ## Network
 > HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile\NetworkThrottlingIndex
 
