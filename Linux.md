@@ -76,3 +76,6 @@ mount -t cifs -o username=user //192.168.1.122/myshare /mnt/share
         sudo nsenter -m -n -t $pid $*
     fi
 ***
+### Extract RPM content
+    rpm2cpio file.rpm | cpio -idmv
+***
