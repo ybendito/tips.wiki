@@ -1,1 +1,1 @@
-asdfa'kf'lf
+[MSFT table of bugcheck codes](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-0x4e--pfn-list-corrupt)
