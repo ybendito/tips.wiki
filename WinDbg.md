@@ -16,6 +16,14 @@
     !amli set traceon
 - all the methods are printed to the debugger
 
+***
+
+### Initial break
+    Ctrl+Alt+K triggers initial break mode
+
+***
+
+
 
 ***
 
