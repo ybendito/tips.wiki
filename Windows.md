@@ -35,3 +35,7 @@ PDB parsing [github](https://github.com/yanqi27/DIA2Dump)
 
 default is usually 10 (packets)
 ***
+    Add/delete ARP entries:
+    netsh interface ip add neighbors "Adapter name" "IP Address" "MAC-address-with-dash"
+    netsh interface ip delete neighbors "Adapter name" "IP Address"
+***
