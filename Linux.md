@@ -13,6 +13,13 @@
 * Client:<br>
 mount -t cifs -o username=user //192.168.1.122/myshare /mnt/share
 ***
+### Enslaving interface
+* nmcli connection add type bridge ifname br0 con-name br0
+* nmcli connection add type bridge-slave ifname eth0 master br0
+* nmcli con sh --active
+* nmcli connection down connection-name
+* nmcli connection up br0
+***
 ### qemu custom parameters (2 variants)
     <domain type='kvm' xmlns:qemu='http://libvirt.org/schemas/domain/qemu/1.0'>
     <qemu:commandline>
